@@ -1,0 +1,57 @@
+{
+    "name": "akiko arnet",
+    "age": 58,
+    "traits": {
+        "Impulsiveness": {
+            "value": 9.4,
+            "descriptor": "Wild (9.4)"
+        },
+        "Ambition": {
+            "value": -5.1,
+            "descriptor": "Modest (-5.1)"
+        },
+        "Loyalty": {
+            "value": 5.9,
+            "descriptor": "Devoted (5.9)"
+        },
+        "Extraversion": {
+            "value": 6.1,
+            "descriptor": "Outgoing (6.1)"
+        },
+        "Discipline": {
+            "value": 3.2,
+            "descriptor": "Orderly (3.2)"
+        },
+        "Wisdom": {
+            "value": 0.8,
+            "descriptor": "Practical (0.8)"
+        },
+        "Intelligence": {
+            "value": 6.3,
+            "descriptor": "Smart (6.3)"
+        },
+        "Charisma": {
+            "value": 6.4,
+            "descriptor": "Charming (6.4)"
+        },
+        "Optimism": {
+            "value": 9.4,
+            "descriptor": "Radiant (9.4)"
+        },
+        "Insanity": {
+            "value": -0.3,
+            "descriptor": "Balanced (-0.3)"
+        }
+    },
+    "bio": "Akiko Arnet is a retired innkeeper, known for her warm hospitality and love of storytelling. In her free time, she enjoys collecting rare books and sharing tales of adventure with travelers who pass through her village.",
+    "reputation": "Akiko Arnet is a beloved figure in her community, known for her infectious optimism and warm hospitality. Travelers often stop at her inn seeking not only rest but also inspiration from her tales of adventure and wisdom.",
+    "values": "{'Philosophy of Life': {'value': 8.5, 'descriptor': 'Simple yet profound (8.5)'}, 'Moral Code': {'value': 7.2, 'descriptor': 'Honor and integrity first (7.2)'}, 'Principles': {'value': 6.9, 'descriptor': 'Kindness and generosity matter most (6.9)'}}",
+    "goal": "Akiko Arnet longs to leave a lasting legacy by sharing her vast collection of rare books and tales of adventure with the world beyond her village, establishing a renowned library that would inspire future generations.",
+    "world": "Akiko Arnet resides in a cozy cottage adjacent to her retired inn, surrounded by lush greenery and a small garden filled with herbs she uses for her famous healing teas. Her days are now spent tending to her book collection, sharing stories with the occasional traveler, and planning her ambitious project to establish a renowned library.",
+    "notes": "Akiko Arnet has a soft spot for stray animals and often takes in wounded creatures that wander into her garden. She keeps a small menagerie of cats, dogs, and birds within her cottage walls.",
+    "plans": {
+        "short_term": "Akiko Arnet plans to finalize the preparations for her upcoming library project by gathering a team of trusted friends and acquaintances, and seeking out potential sponsors or patrons who share her passion for knowledge and storytelling.",
+        "mid_term": "Akiko Arnet plans to embark on a series of journeys to gather rare and forgotten texts from distant lands, seeking out renowned scholars and sages who can aid her in completing her library project. She hopes to return with a wealth of new knowledge and stories to share with the world.",
+        "long_term": "Akiko Arnet hopes to establish her renowned library as a beacon of knowledge and wisdom, attracting scholars and adventurers from far and wide, and leaving a lasting legacy that will outlive her. She dreams of her library becoming a hub for the exchange of ideas, sparking new discoveries and inspiring future generations."
+    }
+}

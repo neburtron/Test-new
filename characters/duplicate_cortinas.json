@@ -1,0 +1,57 @@
+{
+    "name": "duplicate cortinas",
+    "age": 97,
+    "traits": {
+        "Impulsiveness": {
+            "value": -1.4,
+            "descriptor": "Measured (-1.4)"
+        },
+        "Ambition": {
+            "value": 1.1,
+            "descriptor": "Steady (1.1)"
+        },
+        "Loyalty": {
+            "value": -5.5,
+            "descriptor": "Unreliable (-5.5)"
+        },
+        "Extraversion": {
+            "value": -8.5,
+            "descriptor": "Withdrawn (-8.5)"
+        },
+        "Discipline": {
+            "value": 10.0,
+            "descriptor": "Inflexible (10.0)"
+        },
+        "Wisdom": {
+            "value": -0.6,
+            "descriptor": "Practical (-0.6)"
+        },
+        "Intelligence": {
+            "value": -7.7,
+            "descriptor": "Dull (-7.7)"
+        },
+        "Charisma": {
+            "value": 6.6,
+            "descriptor": "Charming (6.6)"
+        },
+        "Optimism": {
+            "value": 0.4,
+            "descriptor": "Realistic (0.4)"
+        },
+        "Insanity": {
+            "value": 8.2,
+            "descriptor": "Volatile (8.2)"
+        }
+    },
+    "bio": "Duplicate Cortinas, a 97-year-old enigmatic figure, spends most of his days as an eccentric antique dealer, scouring dusty markets for rare and obscure artifacts. In his spare time, he dabbles in amateur alchemy, fascinated by the secrets of transmutation and the mysteries of the universe.",
+    "reputation": "Duplicate Cortinas is a mysterious figure, often viewed with a mix of curiosity and suspicion. Some see him as a wise and knowledgeable sage, while others perceive him as eccentric and perhaps even mad.",
+    "values": "{'Values': 'Duplicate Cortinas prioritizes individuality and self-discovery, often sacrificing practical considerations for the sake of his own peculiar pursuits.', 'Principles': \"He operates under a principle of 'follow your own path', disregarding conventional norms and expectations in favor of exploring the unknown.\", 'Moral compass': 'His moral compass is guided by a sense of curiosity-driven justice, where he seeks to uncover hidden truths and right perceived wrongs.'}",
+    "goal": "Duplicate Cortinas seeks to unlock the secrets of the universe and transcend his mortal form through his alchemical pursuits, hoping to attain eternal life and become a being of pure essence.",
+    "world": "Duplicate Cortinas resides in a cramped, dusty shop filled with an assortment of peculiar artifacts and relics, surrounded by shelves overflowing with ancient tomes and mysterious devices. His days are spent rummaging through flea markets and second-hand stores, searching for rare components and obscure texts to aid his alchemical pursuits.",
+    "notes": "Duplicate Cortinas is rumored to have a vast network of underground contacts and sources for his antiquarian pursuits, and is said to possess an uncanny ability to sense hidden value or significance in even the most mundane objects. His shop is often filled with an air of expectancy, as if waiting for some long-awaited discovery or revelation.",
+    "plans": {
+        "short_term": "Duplicate Cortinas plans to acquire a rare, ancient tome rumored to contain secrets of alchemical transmutation, and will stop at nothing to outbid his competitors and secure its possession. He is also preparing for an impending celestial alignment, which he believes will grant him the key to unlocking the next stage in his quest for eternal life.",
+        "mid_term": "Duplicate Cortinas plans to establish a network of like-minded individuals, seeking out others who share his passion for alchemy and the pursuit of eternal life. He aims to create a clandestine society, where members can share knowledge, resources, and expertise to accelerate their quest for transcendence.",
+        "long_term": "Duplicate Cortinas aims to become a master of alchemy, transcending his mortal form and achieving immortality, and plans to establish a mystical order that will carry on his legacy after his passing, ensuring the continuation of his quest for eternal life."
+    }
+}

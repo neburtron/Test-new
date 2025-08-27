@@ -1,0 +1,57 @@
+{
+    "name": "michaela estuardo",
+    "age": 30,
+    "traits": {
+        "Impulsiveness": {
+            "value": 7.7,
+            "descriptor": "Reckless (7.7)"
+        },
+        "Ambition": {
+            "value": -6.0,
+            "descriptor": "Modest (-6.0)"
+        },
+        "Loyalty": {
+            "value": 9.3,
+            "descriptor": "Fanatical (9.3)"
+        },
+        "Extraversion": {
+            "value": 6.0,
+            "descriptor": "Outgoing (6.0)"
+        },
+        "Discipline": {
+            "value": 8.2,
+            "descriptor": "Rigid (8.2)"
+        },
+        "Wisdom": {
+            "value": 1.5,
+            "descriptor": "Practical (1.5)"
+        },
+        "Intelligence": {
+            "value": -5.2,
+            "descriptor": "Simple (-5.2)"
+        },
+        "Charisma": {
+            "value": -3.2,
+            "descriptor": "Bland (-3.2)"
+        },
+        "Optimism": {
+            "value": 8.8,
+            "descriptor": "Positive (8.8)"
+        },
+        "Insanity": {
+            "value": -7.4,
+            "descriptor": "Stoic (-7.4)"
+        }
+    },
+    "bio": "Michaela Estuardo is a skilled blacksmith who spends her days hammering away at the forge, creating tools and weapons for the local villagers. In her free time, she enjoys tinkering with machinery and inventing new gadgets to make her work more efficient, often getting lost in her own thoughts about how to improve her craft.",
+    "reputation": "Michaela Estuardo is a respected and hardworking member of the community, known for her dedication to her craft and her willingness to lend a helping hand. Her passion for innovation and improvement has earned her a reputation as a creative problem-solver.",
+    "values": "{'Care Abouts': 'Michaela Estuardo cares deeply about creating a better life for herself and those around her, prioritizing the well-being of her community and the joy she finds in her work.', 'Principles': \"She lives by the principle that hard work and dedication are key to achieving success, believing that one's passion and creativity should be the driving force behind their endeavors.\", 'Moral Code': 'Michaela holds fast to a moral code that values fairness, honesty, and kindness, always striving to do what is right even in the face of adversity.'}",
+    "goal": "Michaela Estuardo hopes to become a renowned master craftsman, known for her innovative designs and exceptional skills, and to use her talents to build a better future for herself and those around her.",
+    "world": "Michaela Estuardo resides in a small village nestled between rolling hills and dense forests, where she spends her days working at the local forge, surrounded by the sounds of hammering iron and the smell of hot metal. Her life is filled with the rhythmic clanging of tools on anvil, the warmth of the forge's fire, and the satisfaction of creating something new from raw materials.",
+    "notes": "Michaela's fascination with machinery and innovation often leads her to spend hours poring over old books and scrolls in the village library, seeking inspiration for new designs and techniques.",
+    "plans": {
+        "short_term": "Michaela Estuardo plans to complete a new design for a more efficient blacksmithing hammer, hoping to improve her productivity and quality of work. In the coming weeks, she intends to experiment with different materials and techniques to bring her vision to life.",
+        "mid_term": "Michaela Estuardo aims to build a prototype of her new hammer design, refining its functionality and durability through trial and error. She plans to spend the next few months testing and iterating on her design, seeking feedback from fellow villagers and other blacksmiths in the area.",
+        "long_term": "Michaela Estuardo hopes to establish a renowned workshop where she can share her knowledge and skills with others, creating a hub for innovation and craftsmanship in the region, while also continuing to refine and perfect her own craft."
+    }
+}

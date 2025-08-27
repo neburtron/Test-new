@@ -1,0 +1,57 @@
+{
+    "name": "yeva goskov",
+    "age": 92,
+    "traits": {
+        "Impulsiveness": {
+            "value": 4.1,
+            "descriptor": "Spontaneous (4.1)"
+        },
+        "Ambition": {
+            "value": 2.9,
+            "descriptor": "Driven (2.9)"
+        },
+        "Loyalty": {
+            "value": -4.2,
+            "descriptor": "Detached (-4.2)"
+        },
+        "Extraversion": {
+            "value": 7.4,
+            "descriptor": "Gregarious (7.4)"
+        },
+        "Discipline": {
+            "value": 2.6,
+            "descriptor": "Orderly (2.6)"
+        },
+        "Wisdom": {
+            "value": -2.5,
+            "descriptor": "Unwise (-2.5)"
+        },
+        "Intelligence": {
+            "value": 0.0,
+            "descriptor": "Average (0.0)"
+        },
+        "Charisma": {
+            "value": 6.4,
+            "descriptor": "Charming (6.4)"
+        },
+        "Optimism": {
+            "value": 6.2,
+            "descriptor": "Confident (6.2)"
+        },
+        "Insanity": {
+            "value": -7.1,
+            "descriptor": "Calm (-7.1)"
+        }
+    },
+    "bio": "Yeva Goskov is a renowned chronicler of forgotten histories, with a passion for uncovering hidden tales. She spends most of her days pouring over dusty tomes and seeking out reclusive sages, driven by an insatiable curiosity. When not digging into the past, Yeva can be found sharing her findings with fellow enthusiasts at the local tavern or leading impromptu expeditions into the nearby wilderness.",
+    "reputation": "Yeva Goskov is a respected and well-known figure among scholars and adventurers, often sought out for her expertise on forgotten lore and obscure histories. Her charismatic presence and infectious enthusiasm have earned her a reputation as a compelling storyteller and leader of expeditions.",
+    "values": "Yeva Goskov is driven by a desire to uncover hidden truths and share them with others, valuing knowledge over power or wealth. She believes that understanding the past is key to shaping a better future, and that everyone deserves access to the stories and histories that have shaped their world.",
+    "goal": "Yeva Goskov desires to become the premier authority on forgotten histories and lost civilizations, hoping to one day unlock the secrets of a fabled ancient city hidden deep within the heart of the mystical forest.",
+    "world": "Yeva Goskov resides in a small, rustic cottage on the outskirts of the bustling town of Willowdale, surrounded by rolling hills and dense forests. Her life is spent pouring over ancient texts and seeking out reclusive sages, with her days filled with the quiet rhythm of research and exploration.",
+    "notes": "Despite her detached nature, Yeva has a soft spot for stray animals and often takes in wounded creatures found on her travels, which she nurses back to health with a gentle touch. Her extensive knowledge of forgotten lore has also attracted the attention of certain mysterious organizations, who occasionally approach her with cryptic offers or requests.",
+    "plans": {
+        "short_term": "Yeva Goskov plans to embark on a expedition to explore the rumored ruins of an ancient castle, said to hold secrets of a long-lost civilization, and hopes to uncover new knowledge and artifacts to further solidify her reputation as a leading authority on forgotten histories.",
+        "mid_term": "Yeva Goskov plans to venture into the mystical forest, seeking out rumors of a hidden ancient city and hoping to uncover clues that will lead her closer to achieving her long-term goal. She intends to spend several months researching local legends and gathering information before embarking on an expedition to locate the fabled city.",
+        "long_term": "Yeva Goskov hopes to establish a renowned archive of forgotten histories, where she can share her findings and inspire future generations of scholars and adventurers. She envisions a grand, sprawling library filled with ancient texts, artifacts, and relics, serving as a hub for knowledge seekers and explorers from across the land."
+    }
+}

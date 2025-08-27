@@ -1,0 +1,57 @@
+{
+    "name": "erick chinta",
+    "age": 73,
+    "traits": {
+        "Impulsiveness": {
+            "value": -8.1,
+            "descriptor": "Restrained (-8.1)"
+        },
+        "Ambition": {
+            "value": -2.7,
+            "descriptor": "Content (-2.7)"
+        },
+        "Loyalty": {
+            "value": 2.3,
+            "descriptor": "Reliable (2.3)"
+        },
+        "Extraversion": {
+            "value": 7.3,
+            "descriptor": "Gregarious (7.3)"
+        },
+        "Discipline": {
+            "value": 6.9,
+            "descriptor": "Structured (6.9)"
+        },
+        "Wisdom": {
+            "value": 2.2,
+            "descriptor": "Perceptive (2.2)"
+        },
+        "Intelligence": {
+            "value": 7.6,
+            "descriptor": "Brilliant (7.6)"
+        },
+        "Charisma": {
+            "value": 0.5,
+            "descriptor": "Pleasant (0.5)"
+        },
+        "Optimism": {
+            "value": 0.5,
+            "descriptor": "Realistic (0.5)"
+        },
+        "Insanity": {
+            "value": -10.0,
+            "descriptor": "Unflappable (-10.0)"
+        }
+    },
+    "bio": "Erick Chinta, a 73-year-old scholar, has spent most of his life studying ancient tomes and practicing alchemy in his quest for wisdom. When not buried in dusty texts or experimenting with elixirs, he can be found sharing his knowledge with fellow scholars at the local guildhall or tending to his prized botanical garden.",
+    "reputation": "Erick Chinta is respected by the scholarly community for his vast knowledge and impressive alchemical skills, although some whisper that his obsessive focus on his craft has made him somewhat reclusive.",
+    "values": "Erick Chinta is deeply concerned with uncovering ancient truths and understanding the intricate balance of nature. He believes that wisdom and knowledge should be shared freely, but also recognizes the importance of responsible application and cautious experimentation.",
+    "goal": "Erick Chinta hopes to unlock the secrets of a fabled ancient text, said to hold the key to perfecting his alchemical craft and bringing balance to the natural world.",
+    "world": "Erick Chinta resides in a small, secluded cottage on the outskirts of the bustling market town of Willowdale, surrounded by his beloved botanical garden and a collection of rare tomes. His days are filled with quiet contemplation, experimentation, and meticulous record-keeping, as he pours over ancient texts and conducts experiments in pursuit of his lifelong goal.",
+    "notes": "Erick's extensive knowledge has earned him a reputation as a trusted mentor among younger scholars, and his botanical garden is often visited by local herbalists seeking advice on rare plant species. Despite his reclusive nature, Erick's door is always open to those who share his passion for discovery and learning.",
+    "plans": {
+        "short_term": "Erick Chinta plans to spend the next few weeks pouring over a newly acquired ancient text, believed to hold secrets of advanced alchemy, and conducting experiments to refine his craft. He hopes to unlock new insights that will bring him closer to achieving his goal of perfecting his alchemical craft and restoring balance to the natural world.",
+        "mid_term": "Erick Chinta plans to embark on a journey to visit distant libraries and collect rare texts, seeking to uncover clues that will aid him in deciphering the fabled ancient text and ultimately achieving his goal of perfecting his alchemical craft. He hopes to spend several months traveling to various regions, gathering knowledge, and making new discoveries that will propel him closer to his ultimate objective.",
+        "long_term": "Erick Chinta hopes to establish a prestigious alchemical academy, where he can share his knowledge and mentor future generations of scholars. He envisions a place where students can learn from his vast experience and conduct their own research, ultimately leading to breakthroughs that will benefit the world."
+    }
+}

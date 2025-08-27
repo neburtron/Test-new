@@ -1,0 +1,57 @@
+{
+    "name": "sharla masiero",
+    "age": 27,
+    "traits": {
+        "Impulsiveness": {
+            "value": -6.5,
+            "descriptor": "Cautious (-6.5)"
+        },
+        "Ambition": {
+            "value": -7.2,
+            "descriptor": "Modest (-7.2)"
+        },
+        "Loyalty": {
+            "value": 8.1,
+            "descriptor": "Steadfast (8.1)"
+        },
+        "Extraversion": {
+            "value": 6.1,
+            "descriptor": "Outgoing (6.1)"
+        },
+        "Discipline": {
+            "value": 3.1,
+            "descriptor": "Orderly (3.1)"
+        },
+        "Wisdom": {
+            "value": 8.7,
+            "descriptor": "Sagacious (8.7)"
+        },
+        "Intelligence": {
+            "value": 5.1,
+            "descriptor": "Smart (5.1)"
+        },
+        "Charisma": {
+            "value": -0.7,
+            "descriptor": "Pleasant (-0.7)"
+        },
+        "Optimism": {
+            "value": 0.0,
+            "descriptor": "Realistic (0.0)"
+        },
+        "Insanity": {
+            "value": -7.8,
+            "descriptor": "Stoic (-7.8)"
+        }
+    },
+    "bio": "Sharla Masiero is a skilled herbalist and healer who works at the local apothecary, using her knowledge of plants and medicine to help those in need. In her free time, she enjoys studying ancient texts on magic and experimenting with new recipes in her small kitchen garden.",
+    "reputation": "Sharla Masiero is a well-respected and trusted member of her community, known for her exceptional healing skills and kind demeanor. Her reputation as a talented herbalist has earned her a loyal client base and respect from her peers.",
+    "values": "{'Caring About': 'The well-being of her patients, the preservation of natural remedies, and the betterment of her community.', 'Principles': 'Honesty, compassion, and dedication to her craft. She believes in using her skills for the greater good and upholding the integrity of her work.', 'Moral Code': 'Sharla prioritizes the needs of others over her own interests and strives to act with empathy and wisdom. She is guided by a sense of responsibility to use her knowledge and abilities responsibly.'}",
+    "goal": "Sharla Masiero hopes to become a renowned master herbalist and respected leader in her community, dedicating herself to developing innovative remedies that benefit not only those around her but also the natural world she loves.",
+    "world": "Sharla Masiero lives in the bustling market town of Willowdale, surrounded by rolling hills and dense forests. Her days are filled with the sweet scent of herbs and the gentle hum of conversation from the apothecary's patrons, as she tends to her patients, experiments with new remedies, and studies ancient texts in her small but cozy home.",
+    "notes": "Sharla has a special fondness for rare and unusual plants, often spending hours scouring the surrounding forests and meadows for new specimens to study and incorporate into her remedies. Despite her modest ambition, she is fiercely dedicated to her craft and will go to great lengths to ensure that her work benefits not only herself but also those around her.",
+    "plans": {
+        "short_term": "Sharla plans to expand her knowledge of rare and unusual plants by embarking on a short journey to the nearby Whispering Woods, where she hopes to discover new specimens and gain inspiration for innovative remedies. She aims to return with a fresh collection of herbs and recipes to share with her patients and community.",
+        "mid_term": "Sharla plans to establish a small, sustainable herbalism school in Willowdale, where she can share her knowledge and expertise with aspiring healers and botanists, while also continuing to develop her own skills and repertoire of remedies.",
+        "long_term": "Sharla Masiero hopes to establish a renowned herbalism center, where she can bring together like-minded individuals and share her extensive knowledge of rare plants, innovative remedies, and sustainable practices. Her long-term goal is to create a hub for botanical research, education, and community building, ultimately becoming a respected leader in the field of herbalism and making a lasting impact on the natural world."
+    }
+}

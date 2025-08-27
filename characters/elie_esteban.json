@@ -1,0 +1,57 @@
+{
+    "name": "elie esteban",
+    "age": 90,
+    "traits": {
+        "Impulsiveness": {
+            "value": 6.3,
+            "descriptor": "Rash (6.3)"
+        },
+        "Ambition": {
+            "value": 5.0,
+            "descriptor": "Aspiring (5.0)"
+        },
+        "Loyalty": {
+            "value": -8.1,
+            "descriptor": "Fickle (-8.1)"
+        },
+        "Extraversion": {
+            "value": 7.9,
+            "descriptor": "Gregarious (7.9)"
+        },
+        "Discipline": {
+            "value": 4.1,
+            "descriptor": "Orderly (4.1)"
+        },
+        "Wisdom": {
+            "value": -0.7,
+            "descriptor": "Practical (-0.7)"
+        },
+        "Intelligence": {
+            "value": 9.4,
+            "descriptor": "Genius (9.4)"
+        },
+        "Charisma": {
+            "value": 4.7,
+            "descriptor": "Charming (4.7)"
+        },
+        "Optimism": {
+            "value": 1.7,
+            "descriptor": "Hopeful (1.7)"
+        },
+        "Insanity": {
+            "value": -5.0,
+            "descriptor": "Calm (-5.0)"
+        }
+    },
+    "bio": "Elie Esteban, a 90-year-old genius with a gregarious personality, has spent most of his life studying ancient artifacts at the prestigious Arcane Academy. He's an aspiring scholar, often getting lost in his research and neglecting his duties as a curator of the academy's vast library, where he can be found surrounded by dusty tomes and mysterious relics.",
+    "reputation": "Elie Esteban is a brilliant but reclusive scholar, widely respected for his unparalleled knowledge of ancient lore and artifacts. However, many also view him with skepticism due to his tendency to neglect responsibilities and become obsessed with his research.",
+    "values": "Elie Esteban is deeply passionate about uncovering hidden secrets of ancient civilizations, often prioritizing his research over personal relationships and responsibilities. He believes that knowledge should be freely shared among those who can appreciate its value, and he is fiercely protective of the artifacts under his care.",
+    "goal": "Elie Esteban hopes to decipher the secrets of the fabled Celestial Atlas, a lost artifact rumored to hold the key to unlocking the mysteries of the universe, and become the most renowned scholar of his time.",
+    "world": "Elie Esteban resides in the sprawling city of Elyria, nestled between the rolling hills and dense forests of the mystical realm of Aethoria. He spends most of his days within the hallowed halls of the Arcane Academy's library, surrounded by dusty tomes and mysterious relics, pouring over ancient texts and scouring the shelves for hidden clues that might lead him closer to deciphering the secrets of the Celestial Atlas.",
+    "notes": "Elie Esteban's numerous research projects often leave his workspace cluttered with scattered papers and half-finished manuscripts, giving the impression that he is constantly on the brink of a breakthrough. Despite his reclusive nature, Elie has a soft spot for stray animals and can frequently be found sharing his meager rations with the occasional lost kitten or scrappy alley cat.",
+    "plans": {
+        "short_term": "Elie Esteban plans to dedicate the next few weeks to deciphering a recently acquired ancient text, rumored to contain cryptic clues leading to the Celestial Atlas. He hopes to unlock new insights and potentially uncover a hidden passage within the Academy's library that will bring him closer to achieving his goal.",
+        "mid_term": "Elie Esteban plans to venture into the nearby Whispering Woods, seeking ancient ruins and forgotten artifacts that may hold the key to deciphering the Celestial Atlas. He hopes to uncover a hidden temple or ritual site, where he can uncover new knowledge and potentially stumble upon a crucial piece of the puzzle.",
+        "long_term": "Elie Esteban hopes to establish a prestigious research institution, dedicated to uncovering and preserving ancient knowledge, which he believes will be a lasting legacy that honors his life's work. He plans to use his newfound understanding of the Celestial Atlas to fund and guide this endeavor, ensuring that future generations have access to the secrets of the past."
+    }
+}

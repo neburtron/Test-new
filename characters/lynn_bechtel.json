@@ -1,0 +1,57 @@
+{
+    "name": "lynn bechtel",
+    "age": 80,
+    "traits": {
+        "Impulsiveness": {
+            "value": 6.7,
+            "descriptor": "Rash (6.7)"
+        },
+        "Ambition": {
+            "value": 6.9,
+            "descriptor": "Aspiring (6.9)"
+        },
+        "Loyalty": {
+            "value": 6.0,
+            "descriptor": "Devoted (6.0)"
+        },
+        "Extraversion": {
+            "value": 7.1,
+            "descriptor": "Outgoing (7.1)"
+        },
+        "Discipline": {
+            "value": -1.5,
+            "descriptor": "Relaxed (-1.5)"
+        },
+        "Wisdom": {
+            "value": 7.8,
+            "descriptor": "Sagacious (7.8)"
+        },
+        "Intelligence": {
+            "value": 9.3,
+            "descriptor": "Genius (9.3)"
+        },
+        "Charisma": {
+            "value": 4.8,
+            "descriptor": "Charming (4.8)"
+        },
+        "Optimism": {
+            "value": -0.4,
+            "descriptor": "Realistic (-0.4)"
+        },
+        "Insanity": {
+            "value": 5.8,
+            "descriptor": "Erratic (5.8)"
+        }
+    },
+    "bio": "Lynn Bechtel, an 80-year-old sage with a lifetime of wisdom, has spent most of her years as a respected scholar and cartographer. Her fascination with ancient maps and forgotten lore drives her to continue exploring the world, often leading her on impromptu adventures. In her free time, she enjoys collecting rare manuscripts and sharing stories of old at local taverns.",
+    "reputation": "Lynn Bechtel is widely regarded as a brilliant and eccentric scholar, whose unparalleled knowledge of ancient maps and lore has earned her both admiration and caution from those who know her. Her unpredictable nature often leads to whispers of 'madness' among the more conservative elements of society.",
+    "values": "{\"values\":\n\"Principles\": {\"value\": \"6.5\", \"descriptor\": \"Fair-minded (6.5)\"},\n\"Moral compass\": {\"value\": \"7.3\", \"descriptor\": \"Compassionate (7.3)\"},\n\"Caring about\": {\"value\": \"8.2\", \"descriptor\": \"Knowledge and understanding (8.2)\"},\n\"Worldview\": {\"value\": \"8.1\", \"descriptor\": \"Inquisitive and open-minded (8.1)\"}\n}",
+    "goal": "To decipher the secrets of a long-lost cartographer's journal and chart a course to the fabled Golden Isle, where she hopes to uncover ancient knowledge and prove her theories about the world's earliest civilizations.",
+    "world": "Currently, Lynn Bechtel resides in a small, cozy cottage on the outskirts of a bustling market town, surrounded by shelves overflowing with dusty tomes and maps. Her daily routine is a blur of research, experimentation, and exploration, as she pours over ancient texts and charts her own course through the uncharted regions of the world.",
+    "notes": "Despite her advanced age, Lynn's mind remains sharp and her passion for discovery has not wavered, often leading her to take unnecessary risks that worry those close to her. Her erratic nature may be a result of her intense focus on uncovering the secrets of the ancient world.",
+    "plans": {
+        "short_term": "Lynn Bechtel plans to decipher a recently acquired, cryptic map fragment, which she believes will lead her closer to uncovering the secrets of the Golden Isle. She intends to spend the next few weeks pouring over ancient texts and conducting experiments to unlock the map's hidden meanings.",
+        "mid_term": "Lynn Bechtel plans to venture into the nearby wilderness, following a lead on an ancient ruin that may hold clues to deciphering her cryptic map fragment. She hopes to uncover relics and artifacts that will aid in her quest for knowledge and understanding.",
+        "long_term": "Lynn Bechtel hopes to establish a renowned academy of cartography and archaeology, where she can share her knowledge and discoveries with future generations. Her ultimate goal is to write a comprehensive treatise on the ancient world's geography and civilizations, leaving behind a lasting legacy in the field."
+    }
+}

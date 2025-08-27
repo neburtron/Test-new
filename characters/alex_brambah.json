@@ -1,0 +1,57 @@
+{
+    "name": "alex brambah",
+    "age": 86,
+    "traits": {
+        "Impulsiveness": {
+            "value": -4.6,
+            "descriptor": "Cautious (-4.6)"
+        },
+        "Ambition": {
+            "value": -6.3,
+            "descriptor": "Modest (-6.3)"
+        },
+        "Loyalty": {
+            "value": 4.1,
+            "descriptor": "Reliable (4.1)"
+        },
+        "Extraversion": {
+            "value": 4.7,
+            "descriptor": "Outgoing (4.7)"
+        },
+        "Discipline": {
+            "value": -0.6,
+            "descriptor": "Flexible (-0.6)"
+        },
+        "Wisdom": {
+            "value": -6.3,
+            "descriptor": "Shortsighted (-6.3)"
+        },
+        "Intelligence": {
+            "value": -2.6,
+            "descriptor": "Unlearned (-2.6)"
+        },
+        "Charisma": {
+            "value": 5.7,
+            "descriptor": "Charming (5.7)"
+        },
+        "Optimism": {
+            "value": -2.7,
+            "descriptor": "Doubtful (-2.7)"
+        },
+        "Insanity": {
+            "value": -7.8,
+            "descriptor": "Stoic (-7.8)"
+        }
+    },
+    "bio": "Alex Brambah, a seasoned blacksmith of 60 years, has spent most of his life honing his craft in the small town of Willowdale. When not working, he can be found tinkering with his latest project or sharing tales of adventure with fellow patrons at the local tavern.",
+    "reputation": "A respected and skilled blacksmith, Alex Brambah is known for his unwavering dedication to his craft and his warm, outgoing nature. Despite his advancing age, he remains a beloved fixture in Willowdale's community.",
+    "values": "Alex Brambah cares deeply about his community and the people within it, valuing hard work, honesty, and loyalty above all else. He believes that a life well-lived is one of quiet dedication to craft and family, and that true strength lies in resilience and adaptability.",
+    "goal": "Alex Brambah longs to create a legendary sword that will surpass his lifetime's work and cement his legacy as the greatest blacksmith Willowdale has ever known.",
+    "world": "Alex Brambah resides in his cozy blacksmith shop on the outskirts of Willowdale, surrounded by half-finished projects and the familiar scent of hot metal. His days are filled with the rhythmic clang of hammering and the camaraderie of sharing stories with the townspeople at the local tavern.",
+    "notes": "Alex Brambah's stoic demeanor often belies a deep sense of vulnerability, stemming from the loss of his wife and fellow blacksmith many years ago. Despite this, he continues to pour his heart into his craft, driven by the desire to leave a lasting legacy.",
+    "plans": {
+        "short_term": "Alex Brambah plans to focus on completing his latest project, a sword he believes has the potential to surpass his lifetime's work, and share it with the townspeople at the upcoming Harvest Festival to gain feedback and inspiration for future endeavors.",
+        "mid_term": "Alex Brambah intends to embark on a journey to gather rare and exotic metals to incorporate into his legendary sword, seeking out the expertise of other master craftsmen and learning from their experiences to refine his technique.",
+        "long_term": "Alex Brambah hopes to establish a blacksmithing academy in Willowdale, where he can share his knowledge and skills with the next generation of craftsmen, cementing his legacy and ensuring the continued prosperity of the town's community."
+    }
+}

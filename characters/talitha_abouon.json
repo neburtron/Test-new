@@ -1,0 +1,57 @@
+{
+    "name": "talitha abouon",
+    "age": 30,
+    "traits": {
+        "Impulsiveness": {
+            "value": 0.9,
+            "descriptor": "Measured (0.9)"
+        },
+        "Ambition": {
+            "value": 5.4,
+            "descriptor": "Aspiring (5.4)"
+        },
+        "Loyalty": {
+            "value": -6.2,
+            "descriptor": "Unreliable (-6.2)"
+        },
+        "Extraversion": {
+            "value": 5.2,
+            "descriptor": "Outgoing (5.2)"
+        },
+        "Discipline": {
+            "value": 5.1,
+            "descriptor": "Structured (5.1)"
+        },
+        "Wisdom": {
+            "value": 3.8,
+            "descriptor": "Perceptive (3.8)"
+        },
+        "Intelligence": {
+            "value": 4.9,
+            "descriptor": "Smart (4.9)"
+        },
+        "Charisma": {
+            "value": 1.3,
+            "descriptor": "Pleasant (1.3)"
+        },
+        "Optimism": {
+            "value": -4.9,
+            "descriptor": "Cynical (-4.9)"
+        },
+        "Insanity": {
+            "value": 7.0,
+            "descriptor": "Erratic (7.0)"
+        }
+    },
+    "bio": "Talitha Abouon is a skilled weaver and artisan, known for her vibrant tapestries depicting mythological creatures. In her free time, she enjoys attending underground poetry readings and experimenting with alchemical concoctions in her makeshift laboratory.",
+    "reputation": "Talitha Abouon is a creative and ambitious individual, often drawing attention with her bold artistic endeavors, but also raising eyebrows with her erratic behavior and questionable alchemical pursuits.",
+    "values": "{'Values': 'Talitha Abouon deeply cares about artistic expression, freedom of creativity, and the pursuit of knowledge. She believes that the beauty of life lies in its imperfections and chaos, and that true wisdom can only be gained by embracing uncertainty.'}",
+    "goal": "Talitha Abouon desires to become a renowned alchemist and mystic, seeking to unlock the secrets of the universe and manifest her artistic vision through her creations.",
+    "world": "Talitha Abouon resides in a small, eclectic apartment on the outskirts of the city, surrounded by half-finished alchemical projects and rolls of vibrant fabric. Her days are filled with weaving, experimenting, and attending underground poetry readings, often returning home late at night to scribble notes in her worn leather journal.",
+    "notes": "Talitha Abouon's apartment is adorned with strange and exotic trinkets collected from her travels, including a rare, glowing moonstone pendant she found on one of her alchemical excursions. Despite her chaotic nature, her workspace is surprisingly organized, with each experiment carefully labeled and categorized in her worn leather journal.",
+    "plans": {
+        "short_term": "Talitha Abouon plans to finalize her latest alchemical experiment, a potion rumored to grant vivid dreams and increased creativity, with the intention of showcasing it at an upcoming underground art exhibition, where she hopes to gain recognition and potential patrons for her work.",
+        "mid_term": "Talitha Abouon aims to refine her alchemical techniques by studying ancient texts and seeking guidance from local mystics, with the ultimate goal of creating a groundbreaking piece that showcases her mastery of mystical arts. She plans to travel to a nearby monastery, renowned for its extensive library of forbidden knowledge, to uncover new recipes and secrets that can aid in her quest for artistic innovation.",
+        "long_term": "Talitha Abouon hopes to establish a mystical research center, where she can share her knowledge and experiments with like-minded individuals, and create a community that celebrates artistic expression and alchemical innovation. In the long term, she aspires to become a revered mystic, known for her groundbreaking discoveries and masterpieces that blur the lines between art and magic."
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "name": "mick sloan",
+    "age": 74,
+    "traits": {
+        "Impulsiveness": {
+            "value": 2.5,
+            "descriptor": "Spontaneous (2.5)"
+        },
+        "Ambition": {
+            "value": 8.9,
+            "descriptor": "Zealous (8.9)"
+        },
+        "Loyalty": {
+            "value": -1.3,
+            "descriptor": "Fair (-1.3)"
+        },
+        "Extraversion": {
+            "value": 5.5,
+            "descriptor": "Outgoing (5.5)"
+        },
+        "Discipline": {
+            "value": 2.9,
+            "descriptor": "Orderly (2.9)"
+        },
+        "Wisdom": {
+            "value": 5.3,
+            "descriptor": "Insightful (5.3)"
+        },
+        "Intelligence": {
+            "value": -3.2,
+            "descriptor": "Unlearned (-3.2)"
+        },
+        "Charisma": {
+            "value": 6.1,
+            "descriptor": "Charming (6.1)"
+        },
+        "Optimism": {
+            "value": 8.1,
+            "descriptor": "Positive (8.1)"
+        },
+        "Insanity": {
+            "value": -8.2,
+            "descriptor": "Stoic (-8.2)"
+        }
+    },
+    "bio": "Mick Sloan is a charismatic 74-year-old wanderer who has spent most of his life traveling the countryside, sharing tales of old with villagers and trading stories for scraps. When not regaling audiences with exaggerated accounts of his adventures, Mick can be found tending to his prized possession: a worn leather-bound tome filled with cryptic notes and half-remembered spells. His passion for uncovering hidden secrets drives him to seek out long-forgotten ruins and mysterious artifacts.",
+    "reputation": "Mick Sloan is a charming, if slightly eccentric, elderly adventurer who has earned a reputation for spinning captivating yarns and possessing an uncanny knack for stumbling upon hidden treasures. Despite his advanced age, he exudes a youthful energy that inspires confidence in those who meet him.",
+    "values": "Mick Sloan is deeply passionate about uncovering hidden truths, revealing forgotten secrets, and sharing his discoveries with others. He believes that knowledge should be freely shared and that the pursuit of wisdom is a sacred duty.",
+    "goal": "Mick Sloan hopes to finally decipher the ancient tome's secrets and uncover the location of the legendary Lost City of Eldrador, where he believes lies the key to unlocking the mysteries of his family's forgotten magic.",
+    "world": "Mick Sloan is currently residing in a small, rustic inn on the outskirts of the kingdom's capital city, surrounded by dusty tomes and scraps of parchment. His days are spent pouring over his beloved tome, scribbling notes in the margins, and sharing tales with the inn's patrons in exchange for meager rewards.",
+    "notes": "Mick's unlearned nature often leads him to misinterpret ancient texts, resulting in creative but potentially inaccurate interpretations. Despite this, his passion and charm frequently persuade others to overlook these mistakes.",
+    "plans": {
+        "short_term": "Mick plans to set out on a short journey to investigate rumors of an ancient ruin hidden deep within the nearby forest, hoping to uncover new information that will aid him in deciphering the secrets of his beloved tome and potentially lead him closer to finding the Lost City of Eldrador.",
+        "mid_term": "Mick plans to travel to the nearby city of Willowdale, seeking out a renowned scholar who is rumored to possess knowledge about the ancient magic that was once practiced by his family. He hopes to persuade the scholar to share their expertise and provide guidance on deciphering the secrets of his beloved tome.",
+        "long_term": "Mick Sloan hopes to establish a respected school for ancient magic and forgotten knowledge, where he can share his discoveries with others and continue to uncover hidden secrets. Ultimately, he dreams of returning to his family's ancestral lands, where he believes the Lost City of Eldrador lies, and rekindling the once-great magical traditions of his family."
+    }
+}
